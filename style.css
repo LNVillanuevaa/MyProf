@@ -1,0 +1,171 @@
+/* Reset + Fonts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4rem 10%;
+  background: #f5f5f5;
+}
+
+.hero-text {
+  flex: 1;
+  font-size: 1.8rem;
+}
+
+.hero-text .highlight {
+  font-weight: bold;
+}
+
+.hero-text .yellow {
+  color: #ffeb00;
+  font-weight: bold;
+}
+
+.hero-img {
+  flex: 1;
+  text-align: right;
+}
+
+.hero-img img {
+  width: 90%;
+  border-radius: 5px;
+}
+
+/* ABOUT */
+.about {
+  padding: 4rem 10%;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.yellow-bg {
+  background: #ffeb00;
+  padding: 0.3rem 0.6rem;
+}
+
+.about-text p {
+  margin-bottom: 1.5rem;
+  max-width: 600px;
+}
+
+.tags {
+  margin-bottom: 2rem;
+}
+
+.tags span {
+  display: inline-block;
+  margin: 0.4rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #111;
+  font-size: 0.9rem;
+  border-radius: 4px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid #111;
+  text-decoration: none;
+  color: #111;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  background: #111;
+  color: #fff;
+}
+
+/* INFO SECTION */
+.info {
+  display: flex;
+  align-items: center;
+  padding: 4rem 10%;
+  gap: 2rem;
+  background: #f5f5f5;
+}
+
+.info-box {
+  flex: 1;
+}
+
+.info-box h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.info-img {
+  flex: 1;
+  text-align: right;
+}
+
+.info-img img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+/* CONTACT SECTION */
+.contact {
+  padding: 4rem 10%;
+}
+
+.contact h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  border: 1px solid #111;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.contact-form button {
+  padding: 0.8rem;
+  background: #ffeb00;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background: #111;
+  color: #fff;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #111;
+  color: #fff;
+  font-size: 0.9rem;
+}
